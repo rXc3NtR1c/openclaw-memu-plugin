@@ -1,0 +1,44 @@
+{
+  "id": "memu-memory",
+  "name": "memU Memory Integration",
+  "description": "Semantic long-term memory via memU-server - auto-retrieve and auto-memorize",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "baseUrl": {
+        "type": "string",
+        "default": "http://localhost:8000",
+        "description": "memU server URL"
+      },
+      "autoRetrieve": {
+        "type": "boolean",
+        "default": true,
+        "description": "Auto-retrieve context before responses"
+      },
+      "autoMemorize": {
+        "type": "boolean",
+        "default": true,
+        "description": "Auto-memorize after conversations"
+      },
+      "retrieveTopK": {
+        "type": "number",
+        "default": 5,
+        "description": "Number of memories to retrieve"
+      },
+      "retrieveMinScore": {
+        "type": "number",
+        "default": 0.3,
+        "minimum": 0,
+        "maximum": 1,
+        "description": "Minimum relevance score (0-1)"
+      },
+      "memorizeMinMessages": {
+        "type": "number",
+        "default": 2,
+        "description": "Minimum messages to trigger memorization"
+      }
+    }
+  }
+}

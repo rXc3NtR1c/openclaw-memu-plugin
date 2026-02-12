@@ -1,0 +1,40 @@
+{
+  "name": "openclaw-plugin-memu",
+  "version": "0.1.0",
+  "description": "memU semantic memory integration for OpenClaw - auto-retrieve and auto-memorize conversations",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "memory",
+    "semantic-memory",
+    "memu",
+    "ai-memory",
+    "long-term-memory"
+  ],
+  "author": "",
+  "license": "MIT",
+  "homepage": "https://github.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/"
+  },
+  "bugs": {
+    "url": "https://github.com//issues"
+  },
+  "engines": {
+    "openclaw": ">=2026.1.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.1.0"
+  },
+  "openclaw": {
+    "extensions": [
+      "./index.js"
+    ]
+  }
+}
